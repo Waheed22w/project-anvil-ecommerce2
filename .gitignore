@@ -1,0 +1,17 @@
+# Compiled binaries
+/api
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+/dist
+/build
+
+# Task directories and artifacts
+task-*/
+*.zip
+__pycache__/
+*.pyc
+requirements.txt
